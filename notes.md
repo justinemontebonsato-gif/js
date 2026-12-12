@@ -1,3 +1,7 @@
+# MISTAKES:
+
+- When fetching api, on result Success, don't just return the data, also return the same format: ok, status, and data.
+
 # GAPS:
 
 - Error Handling:
@@ -31,6 +35,7 @@
 
 # Error Handling
 
+- in the catch block when fetching api, user console.error, instead of console.log. console.error is simply better for that (just search it up).
 - in error Handling:
   - in whatever success or error, always console.log the status, and statusText, and/or error and related info
   - Try Success: return ok, data, status
@@ -48,3 +53,7 @@
 - Array.isArray(arrayName) - true or false, checks if something is an array.
 
 - array.Length === 0 - checks if an array is empty/null;
+
+- we can use .join("") to join each individual the individual elements together in an array.
+
+- arrayname.replaceChildren() - use this when dealing with updating lists because repeatedly appending will just keep duplicating values. Works just like append, but deletes the current stuff in the element first.
